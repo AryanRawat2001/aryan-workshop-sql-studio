@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run:*)",
+      "Bash(ls -la /Users/aryanrawat2001/Documents/aryan-workshop-sql-studio/.env*)",
+      "Bash(npm install:*)",
+      "Bash(aws bedrock:*)",
+      "Bash(lsof -ti:3001)",
+      "Bash(xargs kill:*)",
+      "Bash(lsof -ti:3000)"
+    ]
+  }
+}
